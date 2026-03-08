@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+
+# Data
+data/
+
+# Predictions
+oof/
+test_preds/
+submissions/
+
+# Models
+models/
+models.zip
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# Cache
+__pycache__/
+*.pyc
+
+# Large generated files
+*.csv
+submission.csv
